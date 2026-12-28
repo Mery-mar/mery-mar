@@ -78,7 +78,3 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mery-mar&layout=compact&theme=radical)
 
 ---
-
-### 📫 Contact Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/meryem-marzouk-66018a25b/)
-[![Email](https://img.shields.io/badge/Email-Contact-orange?style=flat&logo=gmail)](mailto:marzoukmeryem.prof@gmail.com)  
